@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [1.16.2](https://github.com/pawamoy/copier-uv/releases/tag/1.16.2) - 2026-12-16
+
+<small>[Compare with 1.16.1](https://github.com/pawamoy/copier-uv/compare/1.16.1...1.16.2)</small>
+
+### Bug Fixes
+
+- Disable PNG optimization (to avoid having to install pngquant in CI) ([6b45023](https://github.com/pawamoy/copier-uv/commit/6b450232b747db81be0968db2eec9b887e4d6147) by Timothée Mazzucotelli).
+
 ## [1.16.1](https://github.com/pawamoy/copier-uv/releases/tag/1.16.1) - 2026-12-16
 
 <small>[Compare with 1.16.0](https://github.com/pawamoy/copier-uv/compare/1.16.0...1.16.1)</small>
