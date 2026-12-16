@@ -2,6 +2,7 @@ copier
 copier-templates-extensions
 ghp-import
 git-changelog
+insiders
 jinja2
 markdown-callouts
 reuse
