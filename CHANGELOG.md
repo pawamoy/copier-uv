@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [1.16.1](https://github.com/pawamoy/copier-uv/releases/tag/1.16.1) - 2026-12-16
+
+<small>[Compare with 1.16.0](https://github.com/pawamoy/copier-uv/compare/1.16.0...1.16.1)</small>
+
+### Code Refactoring
+
+- Don't continue on error in CI ([bc6da75](https://github.com/pawamoy/copier-uv/commit/bc6da75b3116d0dc61a09c192fa445abdc2f498b) by Timothée Mazzucotelli).
+- Drop sponsors workflow, write contents directly in the template ([8ef1dad](https://github.com/pawamoy/copier-uv/commit/8ef1dad43b991a9abedf9bf55c8bfb0c6fce663f) by Timothée Mazzucotelli).
+
 ## [1.16.0](https://github.com/pawamoy/copier-uv/releases/tag/1.16.0) - 2026-11-27
 
 <small>[Compare with 1.15.7](https://github.com/pawamoy/copier-uv/compare/1.15.7...1.16.0)</small>
