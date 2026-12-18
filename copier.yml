@@ -126,3 +126,8 @@ python_package_command_line_name:
   type: str
   help: Your CLI name if any (for use in the shell)
   default: "{{ project_name | slugify }}"
+
+ci_cross_platform:
+  type: bool
+  help: Run CI checks and tests on macOS and Windows as well as Linux?
+  default: true
