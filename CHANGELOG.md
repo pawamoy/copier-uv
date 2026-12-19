@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [1.17.0](https://github.com/pawamoy/copier-uv/releases/tag/1.17.0) - 2026-12-20
+
+<small>[Compare with 1.16.2](https://github.com/pawamoy/copier-uv/compare/1.16.2...1.17.0)</small>
+
+### Features
+
+- Choose whether macOS and Windows are tested in CI ([e8c43d2](https://github.com/pawamoy/copier-uv/commit/e8c43d25f6373f8c3c8b7ea48ce4d947ba5f4e60) by Timothée Mazzucotelli).
+
+### Code Refactoring
+
+- Rework how sponsors are computed ([3022d45](https://github.com/pawamoy/copier-uv/commit/3022d45e904523080720e5fe21719ca55a453826) by Timothée Mazzucotelli).
+
 ## [1.16.2](https://github.com/pawamoy/copier-uv/releases/tag/1.16.2) - 2026-12-16
 
 <small>[Compare with 1.16.1](https://github.com/pawamoy/copier-uv/compare/1.16.1...1.16.2)</small>
