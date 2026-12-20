@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [1.17.1](https://github.com/pawamoy/copier-uv/releases/tag/1.17.1) - 2026-12-20
+
+<small>[Compare with 1.17.0](https://github.com/pawamoy/copier-uv/compare/1.17.0...1.17.1)</small>
+
+### Bug Fixes
+
+- Fix spacing in workflow file ([211cffc](https://github.com/pawamoy/copier-uv/commit/211cffc9ac29bf32589a24d44ad6e40e6b8b7d7e) by Timothée Mazzucotelli).
+
 ## [1.17.0](https://github.com/pawamoy/copier-uv/releases/tag/1.17.0) - 2026-12-20
 
 <small>[Compare with 1.16.2](https://github.com/pawamoy/copier-uv/compare/1.16.2...1.17.0)</small>
